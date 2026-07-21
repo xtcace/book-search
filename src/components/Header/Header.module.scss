@@ -1,0 +1,36 @@
+@use '../../styles/variables' as *;
+
+.header {
+  border-bottom: 1px solid rgba($gold, 0.25);
+  background: linear-gradient(180deg, $ink-raised 0%, $ink 100%);
+  padding: 3.5rem 1.5rem 2.75rem;
+}
+
+.inner {
+  max-width: $max-width;
+  margin: 0 auto;
+}
+
+.eyebrow {
+  font-family: $font-mono;
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: $gold;
+  margin: 0 0 0.75rem;
+}
+
+.title {
+  font-size: clamp(2.25rem, 5vw, 3.25rem);
+  font-weight: 600;
+  color: $ink-text;
+  max-width: 18ch;
+}
+
+.subtitle {
+  margin: 1rem 0 0;
+  max-width: 52ch;
+  color: $muted;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}

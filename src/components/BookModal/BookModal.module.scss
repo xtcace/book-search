@@ -1,0 +1,148 @@
+@use '../../styles/variables' as *;
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba($ink, 0.82);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  z-index: 10;
+}
+
+.modal {
+  background: $paper;
+  color: $paper-text;
+  border-radius: $radius-lg;
+  max-width: 720px;
+  width: 100%;
+  max-height: 88vh;
+  overflow-y: auto;
+  position: relative;
+  box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.7);
+}
+
+.close {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  border: none;
+  background: $ink;
+  color: $paper;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 0.9rem;
+  z-index: 1;
+}
+
+.content {
+  display: flex;
+  gap: 1.75rem;
+  padding: 2rem;
+}
+
+.cover {
+  flex: 0 0 160px;
+  height: 230px;
+  background: $paper-dim;
+  border-radius: $radius;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+
+  img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+  }
+}
+
+.noCover {
+  font-family: $font-mono;
+  font-size: 0.7rem;
+  color: rgba($paper-text, 0.45);
+}
+
+.details {
+  flex: 1;
+  min-width: 0;
+}
+
+.title {
+  font-size: 1.6rem;
+  line-height: 1.25;
+}
+
+.author {
+  font-family: $font-mono;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: $oxblood;
+  margin: 0.4rem 0 1rem;
+}
+
+.meta {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.6rem 1.5rem;
+  margin: 0 0 1.25rem;
+  padding: 1rem 0;
+  border-top: 1px solid rgba($paper-text, 0.12);
+  border-bottom: 1px solid rgba($paper-text, 0.12);
+
+  div {
+    display: flex;
+    flex-direction: column;
+  }
+
+  dt {
+    font-family: $font-mono;
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: rgba($paper-text, 0.5);
+  }
+
+  dd {
+    margin: 0.15rem 0 0;
+    font-size: 0.9rem;
+  }
+}
+
+.description {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: rgba($paper-text, 0.85);
+}
+
+.previewLink {
+  display: inline-block;
+  margin-top: 1rem;
+  color: $oxblood;
+  font-weight: 600;
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+@media (max-width: 600px) {
+  .content {
+    flex-direction: column;
+    padding: 1.5rem;
+  }
+
+  .cover {
+    align-self: center;
+  }
+
+  .meta {
+    grid-template-columns: 1fr 1fr;
+  }
+}

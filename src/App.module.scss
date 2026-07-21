@@ -1,0 +1,15 @@
+@use './styles/variables' as *;
+
+.app {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.error {
+  max-width: $max-width;
+  margin: 1.25rem auto 0;
+  padding: 0 1.5rem;
+  color: #e08a8a;
+  font-size: 0.9rem;
+}

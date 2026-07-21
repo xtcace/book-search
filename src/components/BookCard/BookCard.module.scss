@@ -1,0 +1,87 @@
+@use '../../styles/variables' as *;
+
+.card {
+  --spine-color: #{$oxblood};
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  background: $paper;
+  border: none;
+  border-radius: $radius;
+  padding: 0;
+  cursor: pointer;
+  box-shadow: $shadow-card;
+  overflow: hidden;
+  position: relative;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  height: 100%;
+
+  &:hover,
+  &:focus-visible {
+    transform: translateY(-3px);
+    box-shadow: 0 2px 0 rgba(0, 0, 0, 0.4), 0 14px 26px -10px rgba(0, 0, 0, 0.65);
+  }
+}
+
+.spine {
+  height: 6px;
+  width: 100%;
+  background: var(--spine-color);
+}
+
+.cover {
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: $paper-dim;
+
+  img {
+    height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+  }
+}
+
+.noCover {
+  font-family: $font-mono;
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba($paper-text, 0.45);
+}
+
+.body {
+  padding: 1rem 1.1rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  flex: 1;
+}
+
+.title {
+  font-family: $font-display;
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: $paper-text;
+  line-height: 1.3;
+}
+
+.author {
+  font-family: $font-mono;
+  font-size: 0.72rem;
+  letter-spacing: 0.03em;
+  color: var(--spine-color);
+  text-transform: uppercase;
+}
+
+.description {
+  font-size: 0.85rem;
+  color: rgba($paper-text, 0.75);
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-top: 0.15rem;
+}

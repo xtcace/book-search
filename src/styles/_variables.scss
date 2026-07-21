@@ -1,0 +1,30 @@
+// Palette — old library card catalog
+$ink: #14171f; // main background, deep ink navy
+$ink-raised: #1c202b; // panels sitting slightly above the background
+$paper: #f4ecd8; // catalog card paper
+$paper-dim: #e8dfc7; // secondary paper surface
+$oxblood: #8a3a3a; // primary accent — book cloth red
+$oxblood-deep: #6c2c2c;
+$gold: #c9a227; // foil accent
+$ink-text: #eee6d3; // body text on dark
+$paper-text: #241f18; // text on paper surfaces
+$muted: #8b90a3; // secondary text on dark
+
+// Spine colors — cycled per card for the catalog-shelf effect
+$spines: (#8a3a3a, #2f5233, #2c4870, #6c4a2f, #7a5a8a, #4a5d52);
+
+// Type
+$font-display: 'Fraunces', 'Georgia', serif;
+$font-body: 'Inter', -apple-system, sans-serif;
+$font-mono: 'IBM Plex Mono', 'Courier New', monospace;
+
+// Layout
+$radius: 2px;
+$radius-lg: 4px;
+$shadow-card: 0 1px 0 rgba(0, 0, 0, 0.4), 0 8px 20px -8px rgba(0, 0, 0, 0.6);
+$max-width: 1200px;
+
+@mixin focus-ring {
+  outline: 2px solid $gold;
+  outline-offset: 2px;
+}
